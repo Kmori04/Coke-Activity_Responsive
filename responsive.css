@@ -1,0 +1,165 @@
+@media (min-width: 993px) and (max-width: 1204px) {
+  .hero {
+    flex-direction: row;
+    text-align: left;
+    padding: 0 8%;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  .coke-can {
+    position: absolute;
+    height: 520px;
+    right: 6%;
+    bottom: 25%;
+    margin-top: 0;
+  }
+
+  .circle {
+    width: 700px;
+    height: 700px;
+    bottom: -20%;
+    right: -19%;
+    transform: none;
+  }
+}
+
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 5%;
+  }
+
+  .coke-can {
+    position: relative; 
+    height: 400px;
+    right: 0;         
+    bottom: 0;         
+    margin-top: 30px;
+  }
+
+  .circle {
+    width: 300px;
+    height: 380px;
+    bottom: -22%; 
+    right: 500%;              
+    transform: translateX(50%); 
+  }
+
+  .card-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .navigation_header {                
+    padding: 14px 20px;               
+    flex-direction: column;         
+    gap: 8px;                        
+    align-items: center;            
+  }
+
+  .logo img {                     
+    height: 48px;                  
+    width: 48px;                      
+  }
+
+  .navigation {                       
+    gap: 14px;                         
+    justify-content: center;           
+  }
+
+  .navigation a {                    
+    font-size: 0.88rem;              
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 6%;                 
+    min-height: 92vh;               
+  }
+
+  .content h1 {
+    font-size: 1.9rem;             
+    margin-top: 8px;                  
+  }
+
+  .content p {
+    font-size: 0.98rem;              
+    margin: 12px auto 16px;         
+    max-width: 30ch;                
+  }
+
+  button {
+    padding: 12px 22px;               
+    border-radius: 999px;           
+  }
+
+  .coke-can {
+    height: 280px;                  
+    margin: 20px auto 0;            
+    display: block;                
+  }
+
+  .circle {
+    width: 750px;
+    height: 430px;
+    bottom: -22%; 
+    right: 50%;              
+    transform: translateX(50%); 
+  }
+
+  .card-container {
+    grid-template-columns: repeat(2, 1fr); 
+  }
+
+  .card {
+    width: 100%;
+  }
+
+  .card img {
+    width: 200px;
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .navigation_header {                 
+    padding: 12px 14px;               
+    gap: 6px;                          
+  }
+
+  .navigation {                         
+    gap: 10px;                         
+  }
+
+  .navigation a {                      
+    font-size: 0.84rem;               
+  }
+
+  .content h1 {
+    font-size: 1.6rem;                 
+  }
+
+  .content p {
+    font-size: 0.9rem;              
+  }
+
+  .coke-can{
+    height: 210px;                 
+  }
+
+  .circle {
+    width: 500px;
+    height: 380px;
+    bottom: -22%; 
+    right: 50%;              
+    transform: translateX(50%); 
+  }
+
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+}
